@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/felixonmars/dnsmasq-china-list",
-  "rev": "194d49c26c543fa77f420a084c9d8020312ab46e",
-  "hash": "sha256-eaUVPv7CvZ+qI0+gFKNiwO5UhpbFzN3COQd2vm/luco=",
+  "rev": "2aec127fbbdd827ef30c363ff1fec4d1c818c650",
+  "hash": "sha256-AF9Cgg88HqifhGwRiIaNWOsULh3YLQki5fi5x9UEwA4=",
   "fetchLFS": false,
   "fetchSubmodules": false,
   "deepClone": false,
